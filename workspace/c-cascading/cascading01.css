@@ -1,0 +1,6 @@
+input{
+    color: hotpink;
+    font-size: 2rem; /* 기본 16px에 앞에 숫자를 곱함*/
+    outline: none;
+    border: 0;
+}

@@ -1,0 +1,745 @@
+@font-face {
+    font-family: font Fallback;
+    src: url(../f-font/fonts/fallback.woff2) format("woff2");
+}
+html, body, #next {
+    font-family:"font Fallback";
+    line-height: 1.5;
+    color: rgb(41, 51, 65);
+}
+
+body {
+    line-height: 1;
+}
+
+* {
+    box-sizing: border-box;
+    word-break: break-word;
+}
+
+html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, acronym, address, big, cite, code, del, dfn, em, img, ins, kbd, q, s, samp, small, strike, strong, sub, sup, tt, var, b, u, i, center, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, caption, tbody, tfoot, thead, tr, th, td, article, aside, canvas, details, embed, figure, figcaption, footer, header, hgroup, menu, nav, output, ruby, section, summary, time, mark, audio, video {
+    margin: 0px;
+    padding: 0px;
+    border: 0px;
+    font-size: 100%;
+    vertical-align: baseline;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+p {
+    margin: 0px;
+}
+
+ol, ul {
+    list-style: none;
+}
+
+ul, li {
+    margin: 0px;
+    padding: 0px;
+    list-style: none;
+}
+
+input {
+    border: none;
+    padding: 0px;
+    outline: none;
+}
+
+button, input, optgroup, select, textarea {
+    font-family: inherit;
+    font-size: inherit;
+    line-height: inherit;
+}
+
+button {
+    background-color: transparent;
+    border: none;
+    padding: 0px;
+    cursor: pointer;
+}
+
+
+main {
+    -webkit-box-flex: 1;
+    flex-grow: 1;
+    width: 100%;
+}
+
+article, aside, details, figcaption, figure, footer, header, hgroup, menu, nav, section {
+    display: block;
+}
+
+.cs1{
+        display: block;
+    }
+
+.cs1 {
+    position: sticky;
+    top: 0px;
+    z-index: 1000;
+    width: 100%;
+    height: var(--gnb-height);
+    color: rgb(41, 51, 65);
+    background-color: rgb(255, 255, 255);
+    border-bottom: 1px solid rgb(239, 241, 245);
+}
+
+.cs2{
+        max-width: 1010px;
+        padding: 18px 20px;
+        margin: 0px auto;
+    }
+
+.cs2{
+    display: flex;
+    -webkit-box-align: center;
+    align-items: center;
+    height: 100%;
+    -webkit-box-pack: justify;
+    justify-content: space-between;
+}
+
+.cs3{
+        gap: 30px;
+        -webkit-box-align: center;
+        align-items: center;
+        flex: inherit;
+    }
+
+.cs3{
+    display: flex;
+}
+
+.cs4{
+        display: none;
+    }
+
+.cs4{
+    position: relative;
+}
+
+.cs5{
+    font-weight: 500;
+    text-align: center;
+    border-width: 1px;
+    border-style: solid;
+    cursor: pointer;
+    user-select: none;
+    transition-property: color, border-color, background-color;
+    transition-duration: 0.15s;
+    transition-timing-function: ease-in-out;
+    color: rgb(41, 51, 65);
+    border-color: transparent;
+    background-color: transparent;
+    padding: 0px;
+    font-size: 14px;
+    width: initial;
+    display: flex;
+}
+
+.cs6{
+    display: flex;
+}
+
+.cs7{
+        margin-top: 1px;
+        display: inline-block;
+    }
+
+.cs8{
+        display: flex;
+    }
+
+.cs8 ul {
+        display: flex;
+        gap: 18px;
+    }
+
+.cs10 {
+    min-height: 1.5rem;
+    line-height: 1.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 0px;
+    padding: 0px;
+    border: 0px;
+    color: rgb(28, 36, 47);
+    text-align: left;
+    display: flex;
+    -webkit-box-align: center;
+    align-items: center;
+}
+
+.cs11 {
+        flex: inherit;
+    }
+    
+.cs12{
+        position: relative;
+        display: block;
+        width: 280px;
+        height: 40px;
+        animation: initial;
+    }
+
+.cs12{
+    left: 0px;
+    top: 0px; 
+    z-index: 1040;
+    background-color: rgb(255, 255, 255);
+}
+
+.cs13{
+        height: 100%;
+        padding: 0px 10px;
+        border: 1px solid transparent;
+        border-radius: 8px;
+        background-color: rgb(239, 241, 245);
+}
+
+.cs13{
+    display: flex;
+    -webkit-box-align: center;
+    align-items: center;
+    width: 100%;
+}
+
+.cs14{
+        display: none;
+    }
+
+.cs15{
+        display: block;
+    }
+
+.cs16{
+        background-color: transparent;
+        font-size: 14px;
+    }
+
+.cs16{
+    width: 100%;
+    height: 100%;
+    padding: 0px 0px 0px 12px;
+    color: rgb(41, 51, 65);
+    caret-color: rgb(105, 59, 242);
+}
+
+
+.cs17{
+    display: flex;
+    -webkit-box-pack: end;
+    justify-content: flex-end;
+    flex: 0 0 33.33%;
+}
+
+.cs17 {
+        flex: inherit;
+    }
+
+
+.cs18{
+    display: none;
+    margin-left: auto;
+}
+
+.cs19{
+        display: none;
+    }
+
+.cs19{
+    display: flex;
+    -webkit-box-align: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.cs20{
+        display: none;
+}
+
+.cs21{
+        display: block;
+    }
+
+.cs22{
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.cs22 > ul {
+        display: flex;
+        -webkit-box-align: center;
+        align-items: center;
+        gap: 16px;
+    }
+
+.cs22 > ul > li.nav-item {
+            display: list-item;
+        }
+
+.cs23{
+    min-height: 1.375rem;
+    line-height: 1.375rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    margin: 0px;
+    padding: 0px;
+    border: 0px;
+    color: rgb(28, 36, 47);
+    text-align: left;
+    display: flex;
+    -webkit-box-align: center;
+    align-items: center;
+}
+
+.cs24{
+    display: inline-block;
+    font-weight: 500;
+    text-align: center;
+    border-width: 1px;
+    border-style: solid;
+    cursor: pointer;
+    user-select: none;
+    transition-property: color, border-color, background-color;
+    transition-duration: 0.15s;
+    transition-timing-function: ease-in-out;
+    color: rgb(255, 255, 255);
+    border-color: rgb(105, 59, 242);
+    background-color: rgb(105, 59, 242);
+    padding: 7px 14px;
+    font-size: 14px;
+    border-radius: 6px;
+    width: initial;
+}
+
+.cs26{
+    position: relative;
+    max-width: calc(452px);
+    margin: 0px auto;
+    padding: 0px 16px;
+    min-height: 300px;
+}
+
+.cs27{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    -webkit-box-align: center;
+    align-items: center;
+    padding-top: 40px;
+}
+
+.cs27{
+        gap: 40px;
+        padding-top: 80px;
+        padding-bottom: 80px;
+    }
+
+.cs28{
+    color: rgb(41, 51, 65);
+    font-size: 28px;
+    font-weight: 500;
+    align-self: flex-start;
+}
+
+.cs28{
+        align-self: center;
+        font-size: 34px;
+}
+
+.cs29{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 424px;
+    background-color: rgb(255, 255, 255);
+    padding-bottom: 80px;
+}
+
+.cs29{
+        padding: 40px;
+        border-radius: 8px;
+        border: 1px solid rgb(239, 241, 245);
+    }
+
+.cs30{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.cs31{
+    display: block;
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.cs32{
+    position: relative;
+    display: flex;
+}
+
+.cs36{
+    padding: 12px;
+    border-radius: 4px;
+    border: 1px solid rgb(224, 229, 235);
+    color: rgb(41, 51, 65);
+    font-size: 16px;
+    width: 100%;
+    outline: none;
+    height: 48px;
+    resize: none;
+}
+
+.cs33{
+    padding: 12px 70px 12px 12px;
+    border-radius: 4px;
+    border: 1px solid rgb(224, 229, 235);
+    color: rgb(41, 51, 65);
+    font-size: 16px;
+    width: 100%;
+    outline: none;
+    height: 48px;
+    resize: none;
+}
+
+.cs34{
+    display: inline-block;
+    font-weight: 500;
+    text-align: center;
+    border-width: 1px;
+    border-style: solid;
+    cursor: pointer;
+    user-select: none;
+    transition-property: color, border-color, background-color;
+    transition-duration: 0.15s;
+    transition-timing-function: ease-in-out;
+    color: rgb(255, 255, 255);
+    border-color: rgb(105, 59, 242);
+    background-color: rgb(105, 59, 242);
+    padding: 11px 12px;
+    font-size: 16px;
+    border-radius: 4px;
+    width: initial;
+}
+
+.cs37{
+    display: flex;
+    gap: 20px;
+    -webkit-box-pack: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    align-items: center;
+    margin-top: 12px;
+    margin-bottom: 32px;
+}
+
+.cs38{
+    color: rgb(106, 118, 133);
+    padding: 6px 0px;
+    font-size: 14px;
+}
+
+.cs39{
+    width: 1px;
+    height: 12px;
+    background-color: rgb(224, 229, 235);
+}
+
+.cs40{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 16px;
+    margin-bottom: 12px;
+}
+
+.cs41{
+    width: 100%;
+    height: 48px;
+    padding: 8px 16px;
+    display: flex;
+    -webkit-box-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    justify-content: center;
+    border-radius: 8px;
+    background-color: rgb(254, 229, 0);
+    color: rgb(0, 0, 0);
+    border: none;
+    cursor: pointer;
+    gap: 4px;
+}
+
+.cs42 {
+    flex-shrink: 0;
+}
+
+.cs43{
+    min-height: 1.25rem;
+    line-height: 1.25rem;
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 0px;
+    padding: 0px;
+    border: 0px;
+    color: unset;
+    text-align: left;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.cs44{
+    width: 100%;
+    height: 48px;
+    padding: 8px 16px;
+    display: flex;
+    -webkit-box-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    justify-content: center;
+    border-radius: 8px;
+    background-color: rgb(3, 199, 90);
+    color: rgb(255, 255, 255);
+    border: none;
+    cursor: pointer;
+    gap: 4px;
+}
+
+.cs45{
+    background-color: rgb(255, 255, 255);
+    border-top: 1px solid rgb(224, 229, 235);
+    padding: 21px 12px 40px;
+}
+
+.cs46{
+    margin: 0px auto;
+    display: block;
+    max-width: 970px;
+    padding: 0px;
+}
+
+.cs47{
+    margin: 0px auto;
+    display: block;
+    max-width: 970px;
+    padding: 0px;
+}
+
+.cs48{
+    display: inline-block;
+    vertical-align: top;
+    margin-bottom: 30px;
+}
+
+.cs49{
+    margin: 0px;
+    font-size: 20px;
+    font-weight: 500;
+    font-stretch: normal;
+    line-height: normal;
+    letter-spacing: normal;
+    color: rgb(105, 59, 242);
+}
+
+.cs49{
+    padding-bottom: 3px;
+}
+
+.cs50{
+    font-size: 14px;
+    line-height: normal;
+    letter-spacing: normal;
+    color: rgb(106, 118, 133);
+    padding-bottom: 30px;
+}
+
+.cs51{
+    display: inline-flex;
+    -webkit-box-align: center;
+    align-items: center;
+    align-content: center;
+    width: 136px;
+    height: 36px;
+    background-color: rgb(105, 59, 242);
+    border-radius: 20.5px;
+    color: rgb(255, 255, 255);
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 36px;
+    letter-spacing: normal;
+    white-space: nowrap;
+    padding-left: 16px;
+    padding-right: 16px;
+    margin-right: 8px;
+    text-align: center;
+    border: none;
+}
+
+.cs52{
+    display: inline-flex;
+    padding-right: 6px;
+}
+
+.cs53{
+    display: inline-block;
+    vertical-align: top;
+    width: auto;
+    margin-bottom: 0px;
+    float: right;
+}
+
+.cs54{
+    margin-bottom: 0px;
+}
+
+.cs55{
+        display: none;
+    }
+
+.cs55{
+    vertical-align: top;
+    min-width: 95px;
+}
+
+.cs56{
+    position: relative;
+    padding-bottom: 5px;
+    line-height: normal;
+    letter-spacing: normal;
+    font-weight: 500;
+    font-size: 14px;
+    cursor: pointer;
+    color: rgb(41, 51, 65);
+} 
+
+.cs57{
+    position: absolute;
+    right: 20px;
+}
+
+.cs58{
+        display: inline-block;
+    }
+
+.cs58{
+    vertical-align: top;
+    min-width: 95px;
+}
+
+.cs59{
+    width: fit-content;
+    position: relative;
+    display: flex;
+    -webkit-box-align: center;
+    align-items: center;
+    -webkit-box-pack: start;
+    justify-content: flex-start;
+    gap: 2px;
+}
+
+.cs60{
+    font-size: 14px;
+    line-height: normal;
+    letter-spacing: normal;
+    color: rgb(106, 118, 133);
+    padding-bottom: 30px;
+}
+
+.cs60{
+    width: 100%;
+    padding: 0px 0px 5px;
+}
+
+
+.cs61{
+    width: 100%
+    display: flex;
+    align-items: flex-end;
+}
+
+.cs62{
+    display: inline-block;
+    vertical-align: top;
+    flex: 1 1 0%;
+}
+
+.cs63{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    line-height: 18px;
+    padding-right: 96px;
+    padding-bottom: 8px;
+}
+
+.cs63 a {
+    font-size: 12px;
+    line-height: normal;
+    letter-spacing: normal;
+    color: rgb(106, 118, 133);
+    font-weight: 500;
+}
+
+.cs64{
+    margin: 0px;
+    font-size: 12px;
+    line-height: normal;
+    letter-spacing: normal;
+    color: rgb(106, 118, 133);
+    display: inline-block;
+    font-weight: normal;
+    text-align: start;
+}
+
+.cs65{
+    display: flex;
+    flex-flow: column wrap;
+    line-height: 18px;
+    padding-right: 0px;
+    padding-bottom: 8px;
+    gap: 0px;
+}
+
+.cs66{
+    text-align: start;
+    display: block;
+    padding: 0px;
+    font-size: 12px;
+}
+
+.cs67{
+    margin: 0px;
+    font-size: 12px;
+    line-height: normal;
+    letter-spacing: normal;
+    color: rgb(106, 118, 133);
+}
+
+.cs68{
+    vertical-align: top;
+    display: flex;
+    column-gap: 12px;
+    flex: 0 0 auto;
+    float: right;
+    padding-bottom: 40px;
+}
+.cs69 > div {
+    display: flex;
+    -webkit-box-pack: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    align-items: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: rgb(224, 229, 235);
+}
